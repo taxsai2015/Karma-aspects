@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --font-cinzel: "Cinzel Decorative", serif;
+  --font-montserrat: "Montserrat", sans-serif;
+  
+  --color-gold: #D4AF37;
+  --color-saturn: #00BFFF;
+  --color-mars: #E0115F;
+  --color-mercury: #50C878;
+  --color-moon: #C0C0C0;
+
+  --animate-spin-slow: spin 20s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Montserrat:wght@300;400;500&display=swap');
+
+body {
+  background-color: #000000;
+  color: #FFFFFF;
+  font-family: var(--font-montserrat);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-cinzel);
+  color: var(--color-gold);
+}
+
+.glow-saturn {
+  box-shadow: 0 0 20px rgba(0, 191, 255, 0.3);
+}
+
+.glow-mars {
+  box-shadow: 0 0 20px rgba(224, 17, 95, 0.3);
+}
+
+.glow-mercury {
+  box-shadow: 0 0 20px rgba(80, 200, 120, 0.3);
+}
+
+.glow-gold {
+  box-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+}
+
+.text-glow-gold {
+  text-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+}
